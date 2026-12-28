@@ -1,0 +1,136 @@
+table dim_person
+	lineageTag: 50690156-a215-5fc9-91ea-795c0683d569
+
+	measure 'People' = COUNTROWS ( dim_person )
+		formatString: #,0
+		displayFolder: People
+		lineageTag: 4d12e6ac-f0ad-5084-86d7-da1aed064055
+
+	measure 'Average Income' = AVERAGE ( dim_person[annual_income] )
+		formatString: #,0
+		displayFolder: People
+		lineageTag: cc02390f-a59c-5f57-ae15-5cac1cf6c2fe
+
+	measure 'Income Coverage %' = DIVIDE ( COUNT ( dim_person[annual_income] ), [People] )
+		formatString: 0.0%
+		displayFolder: People
+		lineageTag: 4ed881b7-de34-5b89-bb52-31f33466a577
+
+	measure 'Culprits' = CALCULATE ( [People], KEEPFILTERS ( dim_person[case_role] <> "Other" ) )
+		formatString: 0
+		displayFolder: Case
+		lineageTag: 7e3e03a3-bf14-5785-9086-64652dee21d3
+
+	column person_id
+		dataType: int64
+		isKey
+		formatString: 0
+		isHidden
+		lineageTag: c30c2f5e-4aa7-5ae4-a66f-b39ef67c27a9
+		summarizeBy: none
+		sourceColumn: person_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column person_name
+		dataType: string
+		lineageTag: b34f081f-334b-5fa1-8e42-0005d74bc382
+		summarizeBy: none
+		sourceColumn: person_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column case_role
+		dataType: string
+		lineageTag: 76d85fae-b7eb-5a17-af88-06812968052a
+		summarizeBy: none
+		sourceColumn: case_role
+
+		annotation SummarizationSetBy = Automatic
+
+	column gender
+		dataType: string
+		lineageTag: 842172af-16e9-5ced-b91e-653e1b85fbe4
+		summarizeBy: none
+		sourceColumn: gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column age
+		dataType: int64
+		formatString: 0
+		lineageTag: 0cdcc1f2-0769-5f64-b855-3b27f83d1448
+		summarizeBy: none
+		sourceColumn: age
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_group
+		dataType: string
+		lineageTag: 55e22c2c-e558-5136-a481-6c068a2a9630
+		summarizeBy: none
+		sourceColumn: age_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column hair_color
+		dataType: string
+		lineageTag: a44e2957-b13b-516c-8202-ee5a682a5ca9
+		summarizeBy: none
+		sourceColumn: hair_color
+
+		annotation SummarizationSetBy = Automatic
+
+	column height_in
+		dataType: int64
+		formatString: 0
+		lineageTag: 0bc4eae1-0f0d-56df-8da3-d376d2bc26bc
+		summarizeBy: none
+		sourceColumn: height_in
+
+		annotation SummarizationSetBy = Automatic
+
+	column car_make
+		dataType: string
+		lineageTag: e325f4ce-a46a-56d2-883d-b3b1fbbbe3c0
+		summarizeBy: none
+		sourceColumn: car_make
+
+		annotation SummarizationSetBy = Automatic
+
+	column car_model
+		dataType: string
+		lineageTag: e5d86f30-0863-5938-902b-fadd4fecf5b2
+		summarizeBy: none
+		sourceColumn: car_model
+
+		annotation SummarizationSetBy = Automatic
+
+	column annual_income
+		dataType: int64
+		formatString: 0
+		lineageTag: 995bca16-33f4-5bf5-a1a7-4fc25f08c4ee
+		summarizeBy: none
+		sourceColumn: annual_income
+
+		annotation SummarizationSetBy = Automatic
+
+	column gym_status
+		dataType: string
+		lineageTag: 18839ca5-5e18-5b72-be42-2fedaf69421b
+		summarizeBy: none
+		sourceColumn: gym_status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_person = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com", [RelativePath = RepoPath & "dim_person.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"person_id", Int64.Type}, {"person_name", type text}, {"case_role", type text}, {"gender", type text}, {"age", Int64.Type}, {"age_group", type text}, {"hair_color", type text}, {"height_in", Int64.Type}, {"car_make", type text}, {"car_model", type text}, {"annual_income", Int64.Type}, {"gym_status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

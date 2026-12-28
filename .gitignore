@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.cache/
+.pbi/
+.aws/
+.env*
+private/
+*.db
+*.zip
+*.xlsx
+receipt.json
+athena.json
+smoke.json
+progress.json

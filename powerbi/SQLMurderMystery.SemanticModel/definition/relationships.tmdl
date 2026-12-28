@@ -1,0 +1,19 @@
+relationship ffb8fd2c-1e81-5ec8-8e34-8707652ee222
+	fromColumn: fact_crimes.date
+	toColumn: dim_date.date
+
+relationship 1a626796-678c-5e06-afc6-75a360dce923
+	fromColumn: fact_event_checkins.date
+	toColumn: dim_date.date
+
+relationship c267485c-ced1-5cb8-858d-1b8fb3e99b6b
+	fromColumn: fact_gym_checkins.date
+	toColumn: dim_date.date
+
+relationship 4dde9d4e-8a05-5790-b887-3b5b0b20f7ec
+	fromColumn: fact_event_checkins.person_id
+	toColumn: dim_person.person_id
+
+relationship bf0f39e6-71f4-5a8e-b26f-0dd6909ec792
+	fromColumn: fact_gym_checkins.person_id
+	toColumn: dim_person.person_id

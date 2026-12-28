@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SQL Murder Mystery"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cd62876f-01db-5fae-8a6d-edfacf191205"
+  }
+}

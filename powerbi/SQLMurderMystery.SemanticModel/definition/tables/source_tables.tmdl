@@ -1,0 +1,37 @@
+table source_tables
+	lineageTag: 3e2896a9-944c-5af5-8b63-dcab9b54835c
+
+	measure 'Source Rows' = SUM ( source_tables[row_count] )
+		formatString: #,0
+		displayFolder: Data
+		lineageTag: dee30abc-af4c-5e59-b852-468266ac0ec6
+
+	column table_name
+		dataType: string
+		lineageTag: 8accb03f-8f20-5e0d-82a3-e56ee5aba4d0
+		summarizeBy: none
+		sourceColumn: table_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column row_count
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: bee37689-352e-502b-9012-7c1dc335fc99
+		summarizeBy: none
+		sourceColumn: row_count
+
+		annotation SummarizationSetBy = Automatic
+
+	partition source_tables = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com", [RelativePath = RepoPath & "source_tables.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"table_name", type text}, {"row_count", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

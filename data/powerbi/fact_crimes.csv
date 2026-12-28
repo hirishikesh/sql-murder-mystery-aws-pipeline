@@ -1,0 +1,1229 @@
+crime_id,date,crime_type,city
+1,2018-01-15,Robbery,NYC
+2,2018-01-15,Murder,Albany
+3,2018-01-15,Murder,Reno
+4,2018-02-15,Murder,SQL City
+5,2018-02-15,Murder,SQL City
+6,2018-01-15,Theft,Chicago
+7,2018-01-15,Fraud,Seattle
+8,2017-07-12,Theft,SQL City
+9,2017-08-20,Arson,SQL City
+10,2017-11-10,Robbery,SQL City
+11,2018-01-03,Bribery,SQL City
+12,2018-01-15,Assault,SQL City
+13,2018-01-15,Assault,SQL City
+14,2017-01-01,Fraud,Long Beach
+15,2017-01-01,Fraud,Oceanside
+16,2017-01-01,Theft,Chicago
+17,2017-01-01,Smuggling,Gilbert
+18,2017-01-01,Assault,Nashville
+19,2017-01-02,Arson,Las Vegas
+20,2017-01-02,Bribery,Riverside
+21,2017-01-02,Theft,Canton
+22,2017-01-02,Smuggling,Alexandria
+23,2017-01-03,Arson,Rochester
+24,2017-01-04,Blackmail,Lacey
+25,2017-01-05,Theft,McAllen
+26,2017-01-05,Robbery,Seaside
+27,2017-01-06,Blackmail,Lewisville
+28,2017-01-06,Blackmail,Jackson
+29,2017-01-06,Theft,High Point
+30,2017-01-07,Bribery,Lorain
+31,2017-01-07,Smuggling,Savannah
+32,2017-01-07,Blackmail,Newark
+33,2017-01-07,Theft,Oklahoma City
+34,2017-01-07,Murder,Memphis
+35,2017-01-08,Murder,Round Lake Beach
+36,2017-01-08,Theft,Louisville
+37,2017-01-08,Murder,Jacksonville
+38,2017-01-09,Robbery,Grand Rapids
+39,2017-01-09,Fraud,North Port
+40,2017-01-09,Arson,Port St. Lucie
+41,2017-01-09,Arson,Little Rock
+42,2017-01-09,Bribery,Visalia
+43,2017-01-10,Blackmail,Kailua
+44,2017-01-11,Murder,Springdale
+45,2017-01-11,Bribery,Lancaster
+46,2017-01-12,Smuggling,Melbourne
+47,2017-01-13,Fraud,Paterson
+48,2017-01-13,Blackmail,Fort Collins
+49,2017-01-13,Assault,Reading
+50,2017-01-14,Fraud,Chicago
+51,2017-01-14,Blackmail,Orange
+52,2017-01-14,Fraud,Lorain
+53,2017-01-15,Assault,Jersey City
+54,2017-01-15,Theft,Hollywood
+55,2017-01-15,Robbery,Cincinnati
+56,2017-01-16,Blackmail,Ontario
+57,2017-01-16,Assault,Plano
+58,2017-01-16,Blackmail,Tallahassee
+59,2017-01-16,Bribery,Memphis
+60,2017-01-16,Smuggling,Las Cruces
+61,2017-01-17,Assault,Anaheim
+62,2017-01-17,Bribery,San Bernardino
+63,2017-01-18,Robbery,Charlotte
+64,2017-01-18,Arson,Wilmington
+65,2017-01-18,Theft,Denton
+66,2017-01-19,Smuggling,Riverside
+67,2017-01-19,Robbery,Asheville
+68,2017-01-21,Arson,Knoxville
+69,2017-01-21,Murder,Murfreesboro
+70,2017-01-22,Robbery,Houston
+71,2017-01-22,Bribery,Oakland
+72,2017-01-22,Bribery,Omaha
+73,2017-01-22,Murder,Temecula
+74,2017-01-22,Assault,Layton
+75,2017-01-23,Blackmail,Arvada
+76,2017-01-23,Assault,Sterling Heights
+77,2017-01-24,Arson,Arlington
+78,2017-01-24,Murder,Santa Clarita
+79,2017-01-24,Robbery,Macon
+80,2017-01-24,Murder,Waterbury
+81,2017-01-25,Murder,Laredo
+82,2017-01-25,Theft,New Bedford
+83,2017-01-26,Arson,Richmond
+84,2017-01-27,Arson,Birmingham
+85,2017-01-27,Blackmail,Richland
+86,2017-01-28,Theft,Newark
+87,2017-01-28,Theft,New Orleans
+88,2017-01-28,Assault,Nashua
+89,2017-01-29,Arson,Bridgeport
+90,2017-01-29,Bribery,Daytona Beach
+91,2017-01-29,Blackmail,Paterson
+92,2017-01-29,Robbery,Saint Louis
+93,2017-01-29,Assault,Irving
+94,2017-01-30,Fraud,Lancaster
+95,2017-01-30,Arson,Allentown
+96,2017-01-30,Fraud,Raleigh
+97,2017-01-31,Bribery,Layton
+98,2017-01-31,Bribery,Apple Valley
+99,2017-01-31,Bribery,Fort Collins
+100,2017-02-01,Fraud,Tuscaloosa
+101,2017-02-02,Blackmail,Boise City
+102,2017-02-02,Robbery,Scranton
+103,2017-02-02,Smuggling,Mesa
+104,2017-02-02,Smuggling,Montgomery
+105,2017-02-03,Arson,Indianapolis
+106,2017-02-03,Smuggling,Montgomery
+107,2017-02-04,Blackmail,Albuquerque
+108,2017-02-04,Theft,Tyler
+109,2017-02-05,Robbery,Montgomery
+110,2017-02-05,Robbery,Irvine
+111,2017-02-05,Smuggling,Reno
+112,2017-02-05,Bribery,Round Lake Beach
+113,2017-02-05,Fraud,Salinas
+114,2017-02-07,Arson,Jefferson
+115,2017-02-07,Murder,Amarillo
+116,2017-02-07,Arson,Duluth
+117,2017-02-08,Theft,Thornton
+118,2017-02-08,Fraud,Portland
+119,2017-02-08,Fraud,Marysville
+120,2017-02-08,Smuggling,Toledo
+121,2017-02-09,Smuggling,Canton
+122,2017-02-09,Smuggling,College Station
+123,2017-02-10,Assault,Fargo
+124,2017-02-10,Arson,Scottsdale
+125,2017-02-10,Blackmail,McAllen
+126,2017-02-10,Bribery,Muskegon
+127,2017-02-11,Arson,Marina
+128,2017-02-12,Fraud,West Valley City
+129,2017-02-12,Assault,Corona
+130,2017-02-12,Robbery,Mesa
+131,2017-02-12,Bribery,Las Cruces
+132,2017-02-14,Fraud,Jackson
+133,2017-02-14,Fraud,Saint Paul
+134,2017-02-14,Assault,Lake Charles
+135,2017-02-14,Bribery,Lakeland
+136,2017-02-15,Arson,Port Arthur
+137,2017-02-15,Theft,McHenry
+138,2017-02-15,Arson,Olathe
+139,2017-02-15,Fraud,Kennewick
+140,2017-02-15,Bribery,Naples
+141,2017-02-16,Arson,Augusta
+142,2017-02-16,Arson,Seattle
+143,2017-02-17,Robbery,Scranton
+144,2017-02-19,Theft,Antioch
+145,2017-02-19,Theft,Irving
+146,2017-02-19,Assault,Kenosha
+147,2017-02-19,Blackmail,Lubbock
+148,2017-02-19,Assault,Grand Rapids
+149,2017-02-20,Murder,Colorado Springs
+150,2017-02-20,Assault,Tyler
+151,2017-02-20,Murder,Madison
+152,2017-02-21,Murder,Chandler
+153,2017-02-21,Theft,San Francisco
+154,2017-02-21,Blackmail,Panama City
+155,2017-02-21,Blackmail,Boise
+156,2017-02-21,Robbery,Winter Haven
+157,2017-02-22,Fraud,Jersey City
+158,2017-02-22,Fraud,Chattanooga
+159,2017-02-22,Bribery,Rochester
+160,2017-02-22,Arson,Havre de Grace
+161,2017-02-22,Assault,El Monte
+162,2017-02-25,Fraud,Youngstown
+163,2017-02-25,Arson,Baltimore
+164,2017-02-25,Murder,Ontario
+165,2017-02-26,Theft,Wichita
+166,2017-02-26,Blackmail,Bridgeport
+167,2017-02-27,Murder,Manchester
+168,2017-02-27,Assault,Reading
+169,2017-02-27,Smuggling,Fairfield
+170,2017-02-27,Assault,Portsmouth
+171,2017-02-28,Blackmail,Corpus Christi
+172,2017-03-01,Assault,Denver
+173,2017-03-01,Robbery,Clarksville
+174,2017-03-01,Arson,Normal
+175,2017-03-01,Arson,Tempe
+176,2017-03-02,Blackmail,Kenosha
+177,2017-03-02,Robbery,Palm Bay
+178,2017-03-02,Bribery,Salem
+179,2017-03-02,Fraud,Victorville
+180,2017-03-02,Murder,Mobile
+181,2017-03-03,Theft,North Las Vegas
+182,2017-03-03,Arson,San Bernardino
+183,2017-03-03,Blackmail,Bethlehem
+184,2017-03-03,Assault,Portland
+185,2017-03-03,Bribery,Naples
+186,2017-03-04,Fraud,Costa Mesa
+187,2017-03-04,Murder,Thousand Oaks
+188,2017-03-04,Smuggling,New London
+189,2017-03-04,Robbery,Bonita Springs
+190,2017-03-04,Robbery,Charleston
+191,2017-03-07,Robbery,West Covina
+192,2017-03-08,Murder,Bonita Springs
+193,2017-03-08,Robbery,Birmingham
+194,2017-03-08,Arson,Hollywood
+195,2017-03-08,Assault,Des Moines
+196,2017-03-10,Assault,Fresno
+197,2017-03-10,Arson,GreenBay
+198,2017-03-10,Theft,Palm Bay
+199,2017-03-10,Theft,Fort Wayne
+200,2017-03-10,Blackmail,Palmdale
+201,2017-03-11,Arson,Fort Wayne
+202,2017-03-11,Bribery,Santa Cruz
+203,2017-03-12,Robbery,San Bernardino
+204,2017-03-12,Arson,Riverside
+205,2017-03-13,Robbery,Inglewood
+206,2017-03-13,Robbery,Miramar
+207,2017-03-13,Fraud,Cape Coral
+208,2017-03-13,Blackmail,Kenosha
+209,2017-03-13,Theft,Yakima
+210,2017-03-15,Blackmail,Hampton
+211,2017-03-15,Smuggling,Daly City
+212,2017-03-15,Robbery,Anchorage
+213,2017-03-15,Theft,Washington
+214,2017-03-15,Assault,Marina
+215,2017-03-16,Smuggling,Chula Vista
+216,2017-03-16,Fraud,Burlington
+217,2017-03-17,Blackmail,Elizabeth
+218,2017-03-17,Smuggling,North Port
+219,2017-03-17,Assault,Davidson County
+220,2017-03-18,Blackmail,Eugene
+221,2017-03-19,Robbery,Brownsville
+222,2017-03-19,Blackmail,Marysville
+223,2017-03-19,Theft,Joliet
+224,2017-03-19,Bribery,Kalamazoo
+225,2017-03-20,Bribery,Palmdale
+226,2017-03-20,Arson,North Charleston
+227,2017-03-22,Blackmail,Huntington
+228,2017-03-22,Robbery,Brighton
+229,2017-03-22,Murder,Syracuse
+230,2017-03-22,Arson,Bellevue
+231,2017-03-23,Arson,Vancouver
+232,2017-03-25,Murder,Denver
+233,2017-03-26,Bribery,Daytona Beach
+234,2017-03-26,Murder,Evansville
+235,2017-03-26,Smuggling,Durham
+236,2017-03-27,Bribery,Milwaukee
+237,2017-03-27,Fraud,Round Lake Beach
+238,2017-03-28,Arson,Denver
+239,2017-03-28,Murder,Louisville
+240,2017-03-29,Blackmail,Oakland
+241,2017-03-29,Arson,Poughkeepsie
+242,2017-03-29,Theft,Murfreesboro
+243,2017-03-29,Murder,Grand Rapids
+244,2017-03-30,Murder,Paterson
+245,2017-03-30,Fraud,Santa Rosa
+246,2017-03-30,Arson,Kalamazoo
+247,2017-03-31,Theft,Winston
+248,2017-03-31,Theft,Roseville
+249,2017-03-31,Fraud,Victorville
+250,2017-04-01,Assault,Downey
+251,2017-04-01,Assault,Fort Walton Beach
+252,2017-04-01,Murder,North Charleston
+253,2017-04-01,Robbery,Lake Charles
+254,2017-04-01,Assault,Santa Clarita
+255,2017-04-03,Fraud,Montgomery
+256,2017-04-03,Murder,Indianapolis
+257,2017-04-05,Assault,Danbury
+258,2017-04-05,Murder,Harrisburg
+259,2017-04-05,Arson,Apple Valley
+260,2017-04-05,Blackmail,Bakersfield
+261,2017-04-05,Murder,Memphis
+262,2017-04-06,Fraud,Ogden
+263,2017-04-07,Arson,Tyler
+264,2017-04-08,Arson,Winston
+265,2017-04-08,Murder,Madison
+266,2017-04-08,Assault,Cleveland
+267,2017-04-08,Fraud,Chula Vista
+268,2017-04-08,Arson,Wilmington
+269,2017-04-09,Assault,Yakima
+270,2017-04-09,Blackmail,Inglewood
+271,2017-04-09,Arson,Port Arthur
+272,2017-04-09,Murder,San Antonio
+273,2017-04-09,Bribery,Chula Vista
+274,2017-04-10,Smuggling,Rockford
+275,2017-04-10,Assault,Kissimmee
+276,2017-04-11,Fraud,Newark
+277,2017-04-11,Smuggling,Bridgeport
+278,2017-04-11,Blackmail,Arlington
+279,2017-04-12,Robbery,Athens
+280,2017-04-12,Smuggling,Honolulu
+281,2017-04-12,Arson,San Buenaventura
+282,2017-04-12,Arson,Harlingen
+283,2017-04-13,Bribery,Roanoke
+284,2017-04-13,Bribery,Daly City
+285,2017-04-14,Arson,Salem
+286,2017-04-14,Smuggling,Athens
+287,2017-04-14,Assault,Providence
+288,2017-04-15,Bribery,Atlantic City
+289,2017-04-15,Theft,Frederick
+290,2017-04-15,Blackmail,Kissimmee
+291,2017-04-15,Bribery,Tyler
+292,2017-04-16,Smuggling,Westminster
+293,2017-04-16,Theft,Charleston
+294,2017-04-16,Fraud,Augusta
+295,2017-04-17,Murder,Aberdeen
+296,2017-04-18,Theft,Santa Clara
+297,2017-04-19,Smuggling,New Haven
+298,2017-04-19,Fraud,Green Bay
+299,2017-04-20,Murder,Scottsdale
+300,2017-04-20,Bribery,Colorado Springs
+301,2017-04-20,Arson,Denver
+302,2017-04-20,Assault,Johnson City
+303,2017-04-21,Bribery,San Francisco
+304,2017-04-21,Smuggling,Sterling Heights
+305,2017-04-21,Bribery,Murfreesboro
+306,2017-04-22,Arson,Merced
+307,2017-04-24,Murder,Wilmington
+308,2017-04-25,Bribery,Cary
+309,2017-04-25,Arson,Fargo
+310,2017-04-25,Murder,Vero Beach
+311,2017-04-25,Fraud,San Antonio
+312,2017-04-26,Smuggling,Redding
+313,2017-04-26,Bribery,Saint Petersburg
+314,2017-04-26,Arson,Washington
+315,2017-04-27,Theft,Riverside
+316,2017-04-27,Theft,Rochester
+317,2017-04-28,Theft,Fort Worth
+318,2017-04-28,Fraud,Dallas
+319,2017-04-28,Smuggling,Elkhart
+320,2017-04-28,Arson,Houma
+321,2017-04-29,Murder,Richland
+322,2017-04-29,Bribery,Harlingen
+323,2017-04-29,Theft,Tacoma
+324,2017-04-30,Assault,Layton
+325,2017-04-30,Bribery,Corpus Christi
+326,2017-04-30,Robbery,Gainesville
+327,2017-04-30,Fraud,Denton
+328,2017-04-30,Fraud,Manchester
+329,2017-05-01,Smuggling,Clarke County
+330,2017-05-02,Murder,Norman
+331,2017-05-02,Arson,San Antonio
+332,2017-05-02,Robbery,Kaneohe
+333,2017-05-03,Assault,Visalia
+334,2017-05-03,Theft,Athens
+335,2017-05-04,Blackmail,Kaneohe
+336,2017-05-04,Assault,Springfield
+337,2017-05-04,Assault,South Lyon
+338,2017-05-05,Bribery,Memphis
+339,2017-05-06,Arson,Duluth
+340,2017-05-06,Arson,Escondido
+341,2017-05-07,Bribery,New Haven
+342,2017-05-07,Theft,McHenry
+343,2017-05-08,Arson,Sarasota
+344,2017-05-08,Assault,Gilbert
+345,2017-05-08,Fraud,Louisville
+346,2017-05-09,Blackmail,Norwich
+347,2017-05-09,Arson,Raleigh
+348,2017-05-09,Robbery,Johnson City
+349,2017-05-09,Robbery,Brownsville
+350,2017-05-09,Theft,Santa Cruz
+351,2017-05-10,Robbery,Berkeley
+352,2017-05-11,Blackmail,Anchorage
+353,2017-05-11,Fraud,Cleveland
+354,2017-05-11,Smuggling,Winston
+355,2017-05-12,Assault,Fort Walton Beach
+356,2017-05-12,Smuggling,Layton
+357,2017-05-13,Murder,Sioux Falls
+358,2017-05-13,Smuggling,Norwich
+359,2017-05-13,Murder,Denton
+360,2017-05-13,Blackmail,St. Petersburg
+361,2017-05-15,Smuggling,Port St. Lucie
+362,2017-05-15,Bribery,Savannah
+363,2017-05-15,Arson,Little Rock
+364,2017-05-16,Theft,Norwalk
+365,2017-05-17,Bribery,Charleston
+366,2017-05-18,Assault,Burlington
+367,2017-05-18,Smuggling,Waco
+368,2017-05-18,Smuggling,Richmond County
+369,2017-05-18,Blackmail,Little Rock
+370,2017-05-19,Robbery,Chandler
+371,2017-05-19,Murder,Jersey City
+372,2017-05-19,Bribery,San Francisco
+373,2017-05-20,Robbery,Madison
+374,2017-05-20,Fraud,San Bernardino
+375,2017-05-20,Theft,Burbank
+376,2017-05-20,Blackmail,Houston
+377,2017-05-22,Bribery,Roseville
+378,2017-05-23,Assault,Boston
+379,2017-05-24,Assault,Buffalo
+380,2017-05-24,Blackmail,Palm Bay
+381,2017-05-25,Bribery,Tulsa
+382,2017-05-25,Robbery,Rochester
+383,2017-05-25,Blackmail,Oklahoma City
+384,2017-05-26,Robbery,Buffalo
+385,2017-05-26,Assault,Bonita Springs
+386,2017-05-27,Fraud,Jackson
+387,2017-05-27,Arson,Downey
+388,2017-05-27,Arson,Port Saint Lucie
+389,2017-05-27,Arson,Los Angeles
+390,2017-05-27,Theft,Ann Arbor
+391,2017-05-28,Assault,Modesto
+392,2017-05-28,Bribery,Champaign
+393,2017-05-28,Smuggling,Chesapeake
+394,2017-05-29,Assault,St. Petersburg
+395,2017-05-29,Fraud,Norwalk
+396,2017-05-29,Smuggling,Scranton
+397,2017-05-29,Robbery,Cape Coral
+398,2017-05-29,Assault,Havre de Grace
+399,2017-05-30,Arson,Apple Valley
+400,2017-05-30,Assault,Frederick
+401,2017-05-30,Arson,Springfield
+402,2017-06-02,Blackmail,Panama City
+403,2017-06-02,Fraud,Reno
+404,2017-06-02,Robbery,Poughkeepsie
+405,2017-06-02,Fraud,Muskegon
+406,2017-06-03,Blackmail,Orlando
+407,2017-06-04,Assault,Portland
+408,2017-06-04,Fraud,Las Cruces
+409,2017-06-04,Murder,Yonkers
+410,2017-06-04,Bribery,Duluth
+411,2017-06-04,Arson,McAllen
+412,2017-06-06,Assault,Detroit
+413,2017-06-06,Bribery,Lancaster
+414,2017-06-06,Fraud,Bel Air
+415,2017-06-06,Bribery,Anaheim
+416,2017-06-06,Assault,Elk Grove
+417,2017-06-07,Bribery,Joliet
+418,2017-06-07,Murder,Cary
+419,2017-06-07,Smuggling,St. Paul
+420,2017-06-09,Assault,Green Bay
+421,2017-06-09,Murder,Bakersfield
+422,2017-06-09,Murder,Oxnard
+423,2017-06-09,Theft,Abilene
+424,2017-06-10,Theft,Colorado Springs
+425,2017-06-10,Smuggling,Paterson
+426,2017-06-10,Bribery,Philadelphia
+427,2017-06-10,Bribery,Knoxville
+428,2017-06-11,Arson,Boston
+429,2017-06-11,Arson,Racine
+430,2017-06-11,Murder,Frederick
+431,2017-06-12,Murder,Oceanside
+432,2017-06-13,Theft,Redding
+433,2017-06-13,Arson,San Francisco
+434,2017-06-14,Robbery,Augusta
+435,2017-06-14,Theft,Hartford
+436,2017-06-14,Robbery,Denton
+437,2017-06-14,Fraud,Roseville
+438,2017-06-15,Robbery,Saginaw
+439,2017-06-15,Blackmail,Santa Ana
+440,2017-06-15,Assault,Bremerton
+441,2017-06-15,Fraud,Huntsville
+442,2017-06-17,Smuggling,Escondido
+443,2017-06-17,Robbery,Atlanta
+444,2017-06-17,Arson,Jersey City
+445,2017-06-18,Blackmail,Corpus Christi
+446,2017-06-18,Smuggling,Gainesville
+447,2017-06-18,Theft,El Paso
+448,2017-06-18,Bribery,Newburgh
+449,2017-06-19,Assault,Shreveport
+450,2017-06-20,Arson,Olympia
+451,2017-06-20,Bribery,Saint Louis
+452,2017-06-20,Robbery,Punta Gorda
+453,2017-06-20,Robbery,Fargo
+454,2017-06-21,Arson,Vallejo
+455,2017-06-21,Robbery,Orange
+456,2017-06-21,Fraud,Boulder
+457,2017-06-21,Murder,Vero Beach
+458,2017-06-22,Blackmail,Marysville
+459,2017-06-22,Arson,Waterbury
+460,2017-06-22,Blackmail,Detroit
+461,2017-06-23,Assault,Portsmouth
+462,2017-06-23,Theft,Canton
+463,2017-06-24,Assault,Muskegon
+464,2017-06-24,Bribery,Costa Mesa
+465,2017-06-24,Smuggling,Lexington
+466,2017-06-24,Fraud,Houston
+467,2017-06-24,Fraud,San Bernardino
+468,2017-06-25,Fraud,Des Moines
+469,2017-06-25,Fraud,Washington
+470,2017-06-25,Assault,Riverside
+471,2017-06-25,Bribery,Sarasota
+472,2017-06-25,Arson,Richmond
+473,2017-06-26,Arson,Sioux Falls
+474,2017-06-26,Robbery,Waterbury
+475,2017-06-26,Robbery,Houma
+476,2017-06-26,Robbery,Albuquerque
+477,2017-06-27,Theft,Las Cruces
+478,2017-06-27,Fraud,Myrtle Beach
+479,2017-06-27,Bribery,Chicago
+480,2017-06-27,Smuggling,Norman
+481,2017-06-28,Smuggling,Port Orange
+482,2017-06-28,Robbery,Grayslake
+483,2017-06-28,Robbery,Vancouver
+484,2017-06-28,Assault,Toledo
+485,2017-06-28,Arson,Richmond
+486,2017-06-29,Theft,GreenBay
+487,2017-06-29,Smuggling,Atlantic City
+488,2017-06-29,Smuggling,Omaha
+489,2017-06-29,Theft,Daly City
+490,2017-06-30,Smuggling,Abilene
+491,2017-07-02,Assault,Irving
+492,2017-07-02,Blackmail,Daly City
+493,2017-07-04,Murder,Hampton
+494,2017-07-04,Arson,Warren
+495,2017-07-04,Theft,Davidson County
+496,2017-07-04,Murder,Cary
+497,2017-07-05,Blackmail,Evansville
+498,2017-07-05,Murder,Grand Prairie
+499,2017-07-05,Theft,Greensboro
+500,2017-07-06,Arson,Odessa
+501,2017-07-06,Bribery,Lowell
+502,2017-07-06,Smuggling,Duluth
+503,2017-07-06,Murder,Independence
+504,2017-07-07,Assault,Sterling Heights
+505,2017-07-07,Fraud,Fullerton
+506,2017-07-07,Murder,Salt Lake City
+507,2017-07-07,Fraud,Durham
+508,2017-07-08,Robbery,St. Petersburg
+509,2017-07-08,Murder,St. Louis
+510,2017-07-08,Smuggling,Newark
+511,2017-07-09,Bribery,Kissimmee
+512,2017-07-09,Fraud,Dallas
+513,2017-07-09,Blackmail,Providence
+514,2017-07-09,Fraud,Grayslake
+515,2017-07-09,Robbery,Dallas
+516,2017-07-10,Assault,Evansville
+517,2017-07-10,Assault,Tempe
+518,2017-07-10,Arson,Fort Lauderdale
+519,2017-07-13,Assault,Saint Louis
+520,2017-07-13,Theft,Orem
+521,2017-07-13,Blackmail,Bakersfield
+522,2017-07-13,Blackmail,Newark
+523,2017-07-13,Fraud,Lancaster
+524,2017-07-14,Assault,Bel Air
+525,2017-07-15,Fraud,Green Bay
+526,2017-07-15,Bribery,Evansville
+527,2017-07-15,Assault,Thousand Oaks
+528,2017-07-15,Smuggling,Louisville
+529,2017-07-16,Murder,Riverside
+530,2017-07-20,Murder,Hollywood
+531,2017-07-20,Theft,Green Bay
+532,2017-07-20,Blackmail,Jacksonville
+533,2017-07-20,Fraud,Aurora
+534,2017-07-21,Assault,Saint Louis
+535,2017-07-21,Fraud,Boulder
+536,2017-07-21,Arson,Colorado Springs
+537,2017-07-23,Blackmail,Duluth
+538,2017-07-23,Blackmail,Clearwater
+539,2017-07-24,Blackmail,Savannah
+540,2017-07-24,Murder,North Port
+541,2017-07-24,Assault,Daytona Beach
+542,2017-07-24,Blackmail,Mobile
+543,2017-07-26,Robbery,Escondido
+544,2017-07-26,Arson,Portsmouth
+545,2017-07-26,Theft,Los Angeles
+546,2017-07-28,Robbery,Jefferson
+547,2017-07-28,Arson,Saint Paul
+548,2017-07-28,Arson,Eugene
+549,2017-07-29,Arson,Corpus Christi
+550,2017-07-29,Robbery,McAllen
+551,2017-07-29,Arson,Santa Maria
+552,2017-07-29,Fraud,Overland Park
+553,2017-07-30,Fraud,North Las Vegas
+554,2017-07-30,Theft,Fort Lauderdale
+555,2017-07-31,Smuggling,Birmingham
+556,2017-07-31,Fraud,Boise
+557,2017-08-01,Smuggling,Bonita Springs
+558,2017-08-02,Robbery,Tucson
+559,2017-08-02,Murder,Flint
+560,2017-08-02,Assault,Port Orange
+561,2017-08-02,Blackmail,Cincinnati
+562,2017-08-03,Fraud,Youngstown
+563,2017-08-05,Assault,New London
+564,2017-08-05,Fraud,Bel Air
+565,2017-08-06,Bribery,Deltona
+566,2017-08-06,Theft,Winter Haven
+567,2017-08-06,Assault,Rancho Cucamonga
+568,2017-08-06,Assault,Gainesville
+569,2017-08-06,Bribery,Toledo
+570,2017-08-08,Murder,Costa Mesa
+571,2017-08-09,Arson,Monterey
+572,2017-08-09,Robbery,Santa Rosa
+573,2017-08-10,Fraud,Toledo
+574,2017-08-10,Murder,Aberdeen
+575,2017-08-10,Murder,Fairfield
+576,2017-08-10,Arson,Havre de Grace
+577,2017-08-13,Assault,Cedar Rapids
+578,2017-08-13,Blackmail,Little Rock
+579,2017-08-14,Smuggling,New Bedford
+580,2017-08-17,Fraud,Berkeley
+581,2017-08-19,Blackmail,Eugene
+582,2017-08-19,Assault,Topeka
+583,2017-08-20,Robbery,Mesquite
+584,2017-08-20,Arson,Medford
+585,2017-08-20,Murder,Charleston
+586,2017-08-20,Blackmail,Lewisville
+587,2017-08-20,Robbery,Oxnard
+588,2017-08-21,Theft,New Orleans
+589,2017-08-21,Smuggling,Olathe
+590,2017-08-22,Theft,Escondido
+591,2017-08-22,Robbery,Augusta
+592,2017-08-22,Robbery,South Lyon
+593,2017-08-23,Theft,Colorado Springs
+594,2017-08-23,Arson,North Las Vegas
+595,2017-08-24,Smuggling,Temecula
+596,2017-08-24,Murder,Syracuse
+597,2017-08-24,Bribery,Gainesville
+598,2017-08-24,Theft,Bellevue
+599,2017-08-25,Fraud,Lincoln
+600,2017-08-25,Robbery,Santa Maria
+601,2017-08-25,Robbery,Erie
+602,2017-08-25,Assault,Richland
+603,2017-08-26,Assault,Newark
+604,2017-08-26,Arson,Charlotte
+605,2017-08-26,Arson,Sarasota
+606,2017-08-26,Murder,Little Rock
+607,2017-08-26,Theft,Thornton
+608,2017-08-27,Assault,Hollywood
+609,2017-08-27,Smuggling,Columbus
+610,2017-08-28,Theft,McAllen
+611,2017-08-30,Robbery,Waterbury
+612,2017-08-30,Smuggling,Hampton
+613,2017-08-30,Robbery,Burlington
+614,2017-08-30,Blackmail,Hayward
+615,2017-08-31,Murder,Virginia Beach
+616,2017-09-01,Theft,Lancaster
+617,2017-09-01,Fraud,Kalamazoo
+618,2017-09-01,Bribery,Elizabeth
+619,2017-09-01,Arson,Murfreesboro
+620,2017-09-01,Blackmail,Dallas
+621,2017-09-03,Fraud,Long Beach
+622,2017-09-04,Bribery,Cape Coral
+623,2017-09-04,Theft,Youngstown
+624,2017-09-04,Theft,Billings
+625,2017-09-05,Robbery,Las Cruces
+626,2017-09-06,Theft,Canton
+627,2017-09-06,Smuggling,Yakima
+628,2017-09-06,Murder,Dallas
+629,2017-09-06,Fraud,Santa Clarita
+630,2017-09-06,Bribery,Aurora
+631,2017-09-07,Theft,Chandler
+632,2017-09-07,Murder,Honolulu
+633,2017-09-07,Murder,Gastonia
+634,2017-09-08,Fraud,Panama City
+635,2017-09-08,Assault,Springdale
+636,2017-09-08,Smuggling,Duluth
+637,2017-09-08,Murder,Lacey
+638,2017-09-08,Fraud,Fullerton
+639,2017-09-09,Murder,Corona
+640,2017-09-09,Murder,Grayslake
+641,2017-09-09,Murder,Provo
+642,2017-09-09,Arson,Oxnard
+643,2017-09-10,Blackmail,Scottsdale
+644,2017-09-11,Bribery,Worcester
+645,2017-09-11,Smuggling,Sioux City
+646,2017-09-13,Theft,Clarke County
+647,2017-09-13,Arson,Cincinnati
+648,2017-09-13,Blackmail,McHenry
+649,2017-09-13,Assault,Memphis
+650,2017-09-14,Smuggling,St. Louis
+651,2017-09-14,Bribery,High Point
+652,2017-09-15,Blackmail,Detroit
+653,2017-09-15,Theft,Atlanta
+654,2017-09-15,Assault,Kissimmee
+655,2017-09-15,Theft,Kissimmee
+656,2017-09-15,Blackmail,Henderson
+657,2017-09-16,Theft,Houma
+658,2017-09-16,Bribery,Visalia
+659,2017-09-16,Theft,Pueblo
+660,2017-09-17,Murder,McHenry
+661,2017-09-17,Blackmail,Port Arthur
+662,2017-09-17,Theft,Melbourne
+663,2017-09-17,Assault,Bloomington
+664,2017-09-18,Smuggling,Winston
+665,2017-09-18,Blackmail,Toledo
+666,2017-09-18,Theft,Fayetteville
+667,2017-09-18,Bribery,Gilbert
+668,2017-09-19,Theft,Amarillo
+669,2017-09-19,Robbery,Bridgeport
+670,2017-09-19,Fraud,Bradenton
+671,2017-09-19,Bribery,Rockford
+672,2017-09-20,Robbery,Wilmington
+673,2017-09-20,Theft,Trenton
+674,2017-09-21,Murder,South Bend
+675,2017-09-21,Fraud,Bremerton
+676,2017-09-21,Blackmail,Tallahassee
+677,2017-09-21,Blackmail,Minneapolis
+678,2017-09-21,Blackmail,Phoenix
+679,2017-09-22,Smuggling,Hollywood
+680,2017-09-22,Assault,Hagerstown
+681,2017-09-22,Assault,St. Paul
+682,2017-09-22,Assault,Tucson
+683,2017-09-25,Bribery,Bloomington
+684,2017-09-26,Bribery,Davenport
+685,2017-09-26,Smuggling,Jackson
+686,2017-09-26,Robbery,Phoenix
+687,2017-09-26,Murder,Cathedral City
+688,2017-09-26,Arson,Warren
+689,2017-09-27,Robbery,Marina
+690,2017-09-27,Fraud,Macon
+691,2017-09-27,Assault,Murrieta
+692,2017-09-27,Smuggling,Clearwater
+693,2017-09-27,Blackmail,Fresno
+694,2017-09-28,Robbery,Richmond County
+695,2017-09-28,Robbery,Springfield
+696,2017-09-28,Blackmail,Canton
+697,2017-09-29,Murder,Hartford
+698,2017-09-30,Blackmail,Garland
+699,2017-09-30,Arson,Sioux City
+700,2017-09-30,Bribery,Santa Ana
+701,2017-10-02,Blackmail,Lacey
+702,2017-10-02,Murder,Glendale
+703,2017-10-02,Bribery,Tampa
+704,2017-10-02,Fraud,Thousand Oaks
+705,2017-10-02,Theft,Mesa
+706,2017-10-03,Murder,Punta Gorda
+707,2017-10-04,Smuggling,Lakewood
+708,2017-10-04,Assault,Sterling Heights
+709,2017-10-04,Smuggling,Norman
+710,2017-10-04,Assault,Detroit
+711,2017-10-05,Murder,Cape Coral
+712,2017-10-05,Bribery,Durham
+713,2017-10-06,Bribery,Rockford
+714,2017-10-07,Blackmail,Fort Smith
+715,2017-10-09,Robbery,Lake Charles
+716,2017-10-09,Fraud,Inglewood
+717,2017-10-09,Bribery,Waterloo
+718,2017-10-10,Murder,Cedar Rapids
+719,2017-10-10,Smuggling,Jersey City
+720,2017-10-10,Smuggling,Cedar Rapids
+721,2017-10-12,Bribery,Akron
+722,2017-10-12,Arson,Norwalk
+723,2017-10-12,Theft,Layton
+724,2017-10-12,Arson,Aurora
+725,2017-10-12,Murder,Davenport
+726,2017-10-13,Arson,Antioch
+727,2017-10-13,Bribery,West Covina
+728,2017-10-13,Fraud,Evansville
+729,2017-10-13,Murder,Nashua
+730,2017-10-13,Murder,Stockton
+731,2017-10-14,Bribery,New Orleans
+732,2017-10-15,Murder,Eugene
+733,2017-10-15,Murder,Austin
+734,2017-10-15,Arson,Lubbock
+735,2017-10-15,Robbery,Washington
+736,2017-10-16,Theft,Havre de Grace
+737,2017-10-16,Murder,Modesto
+738,2017-10-16,Murder,Odessa
+739,2017-10-17,Bribery,Kalamazoo
+740,2017-10-17,Murder,Bakersfield
+741,2017-10-17,Bribery,Atlanta
+742,2017-10-17,Blackmail,Cedar Rapids
+743,2017-10-18,Blackmail,Chattanooga
+744,2017-10-18,Fraud,Sioux City
+745,2017-10-18,Murder,Antioch
+746,2017-10-18,Robbery,Daytona Beach
+747,2017-10-19,Theft,Aurora
+748,2017-10-19,Theft,Minneapolis
+749,2017-10-20,Bribery,Waterbury
+750,2017-10-20,Theft,Harrisburg
+751,2017-10-21,Bribery,Huntington
+752,2017-10-21,Murder,Billings
+753,2017-10-22,Blackmail,Bradenton
+754,2017-10-23,Theft,GreenBay
+755,2017-10-23,Bribery,Evansville
+756,2017-10-23,Murder,Round Lake Beach
+757,2017-10-23,Fraud,Santa Cruz
+758,2017-10-23,Smuggling,Murfreesboro
+759,2017-10-24,Murder,Rockford
+760,2017-10-24,Smuggling,Orem
+761,2017-10-24,Theft,Clarksville
+762,2017-10-25,Arson,Daly City
+763,2017-10-25,Assault,Providence
+764,2017-10-25,Arson,Port Arthur
+765,2017-10-27,Arson,Cambridge
+766,2017-10-27,Murder,Youngstown
+767,2017-10-27,Robbery,Waterbury
+768,2017-10-27,Fraud,San Jose
+769,2017-10-28,Arson,Yakima
+770,2017-10-28,Bribery,Jersey City
+771,2017-10-28,Assault,Peoria
+772,2017-10-29,Murder,Washington
+773,2017-10-29,Assault,Hagerstown
+774,2017-10-29,Robbery,Murfreesboro
+775,2017-10-31,Arson,Lubbock
+776,2017-11-01,Assault,Oxnard
+777,2017-11-01,Smuggling,Yonkers
+778,2017-11-01,Assault,Mesquite
+779,2017-11-02,Smuggling,Chesapeake
+780,2017-11-02,Bribery,Santa Clarita
+781,2017-11-03,Murder,Vero Beach
+782,2017-11-04,Fraud,Fort Collins
+783,2017-11-05,Smuggling,Fort Collins
+784,2017-11-05,Arson,Fayetteville
+785,2017-11-05,Fraud,Port Saint Lucie
+786,2017-11-05,Bribery,New London
+787,2017-11-06,Robbery,Myrtle Beach
+788,2017-11-06,Murder,Charleston
+789,2017-11-06,Assault,Oklahoma City
+790,2017-11-07,Blackmail,Berkeley
+791,2017-11-07,Assault,Augusta
+792,2017-11-07,Murder,Concord
+793,2017-11-07,Arson,Tucson
+794,2017-11-07,Blackmail,Clearwater
+795,2017-11-08,Smuggling,Corpus Christi
+796,2017-11-08,Blackmail,Rockford
+797,2017-11-08,Arson,Yonkers
+798,2017-11-08,Assault,Clarksville
+799,2017-11-09,Blackmail,Waterbury
+800,2017-11-09,Robbery,Jersey City
+801,2017-11-09,Arson,Denver
+802,2017-11-10,Assault,Richmond
+803,2017-11-10,Smuggling,Virginia Beach
+804,2017-11-10,Smuggling,Olathe
+805,2017-11-11,Blackmail,Little Rock
+806,2017-11-11,Theft,Clarke County
+807,2017-11-11,Bribery,Hialeah
+808,2017-11-12,Murder,Downey
+809,2017-11-13,Fraud,Flint
+810,2017-11-13,Assault,Oxnard
+811,2017-11-13,Bribery,Long Beach
+812,2017-11-14,Assault,Inglewood
+813,2017-11-14,Assault,Elk Grove
+814,2017-11-14,Theft,Norwalk
+815,2017-11-16,Bribery,Kenosha
+816,2017-11-16,Fraud,Fort Smith
+817,2017-11-17,Robbery,Jersey City
+818,2017-11-18,Theft,Durham
+819,2017-11-19,Blackmail,Harrisburg
+820,2017-11-19,Blackmail,San Antonio
+821,2017-11-19,Theft,Springdale
+822,2017-11-19,Fraud,Athens
+823,2017-11-19,Assault,Little Rock
+824,2017-11-20,Robbery,Winter Haven
+825,2017-11-20,Smuggling,Sacramento
+826,2017-11-20,Robbery,St. Paul
+827,2017-11-21,Arson,New York City
+828,2017-11-21,Theft,Paterson
+829,2017-11-21,Fraud,New York City
+830,2017-11-22,Bribery,Killeen
+831,2017-11-22,Robbery,Fayetteville
+832,2017-11-22,Murder,Madison
+833,2017-11-22,Fraud,Kalamazoo
+834,2017-11-23,Robbery,Sunnyvale
+835,2017-11-23,Fraud,Pomona
+836,2017-11-23,Bribery,Westminster
+837,2017-11-23,Smuggling,Appleton
+838,2017-11-23,Blackmail,Ocala
+839,2017-11-24,Murder,Ocala
+840,2017-11-24,Bribery,Seattle
+841,2017-11-24,Fraud,Wilmington
+842,2017-11-24,Assault,Sioux Falls
+843,2017-11-24,Bribery,Akron
+844,2017-11-25,Smuggling,Monroe
+845,2017-11-26,Murder,Port Orange
+846,2017-11-26,Murder,Hemet
+847,2017-11-26,Theft,Salem
+848,2017-11-26,Arson,Hollywood
+849,2017-11-27,Fraud,Cedar Rapids
+850,2017-11-27,Fraud,Bakersfield
+851,2017-11-27,Robbery,Chicago
+852,2017-11-27,Theft,Sacramento
+853,2017-11-27,Blackmail,Miramar
+854,2017-11-28,Theft,Santa Clarita
+855,2017-11-28,Fraud,Ann Arbor
+856,2017-11-28,Arson,Huntington
+857,2017-11-28,Murder,Topeka
+858,2017-11-28,Theft,Providence
+859,2017-11-30,Smuggling,Lewisville
+860,2017-11-30,Assault,Dallas
+861,2017-11-30,Fraud,Saint Petersburg
+862,2017-11-30,Arson,Hayward
+863,2017-12-02,Bribery,Baltimore
+864,2017-12-02,Robbery,Salinas
+865,2017-12-02,Theft,Youngstown
+866,2017-12-02,Bribery,Tuscaloosa
+867,2017-12-03,Murder,Yakima
+868,2017-12-03,Assault,Springdale
+869,2017-12-03,Bribery,Peoria
+870,2017-12-04,Assault,Killeen
+871,2017-12-04,Bribery,Carrollton
+872,2017-12-05,Theft,Greensboro
+873,2017-12-05,Assault,Fort Wayne
+874,2017-12-05,Smuggling,Irving
+875,2017-12-05,Theft,Richmond
+876,2017-12-05,Murder,Providence
+877,2017-12-06,Robbery,Scranton
+878,2017-12-06,Theft,Lexington
+879,2017-12-06,Blackmail,Aurora
+880,2017-12-06,Fraud,Scranton
+881,2017-12-06,Theft,Toledo
+882,2017-12-08,Smuggling,Vero Beach
+883,2017-12-08,Murder,Norman
+884,2017-12-08,Murder,Fairfield
+885,2017-12-08,Theft,Baltimore
+886,2017-12-09,Arson,Santa Cruz
+887,2017-12-11,Theft,Visalia
+888,2017-12-11,Robbery,Gulfport-Biloxi
+889,2017-12-11,Robbery,Athens
+890,2017-12-12,Robbery,Baton Rouge
+891,2017-12-12,Assault,Odessa
+892,2017-12-12,Robbery,Nashville
+893,2017-12-12,Theft,Cleveland
+894,2017-12-12,Fraud,Chula Vista
+895,2017-12-13,Assault,Round Lake Beach
+896,2017-12-13,Theft,Pueblo
+897,2017-12-13,Smuggling,Orlando
+898,2017-12-15,Theft,Corona
+899,2017-12-15,Assault,North Charleston
+900,2017-12-16,Robbery,Richmond County
+901,2017-12-17,Robbery,Boston
+902,2017-12-17,Robbery,Orlando
+903,2017-12-17,Bribery,McAllen
+904,2017-12-17,Arson,Fargo
+905,2017-12-19,Arson,Newport News
+906,2017-12-19,Murder,Marina
+907,2017-12-19,Blackmail,Harlingen
+908,2017-12-19,Assault,Fort Walton Beach
+909,2017-12-20,Theft,Kissimmee
+910,2017-12-20,Theft,Nashua
+911,2017-12-20,Assault,Merced
+912,2017-12-20,Blackmail,Palm Springs
+913,2017-12-21,Bribery,Lorain
+914,2017-12-22,Assault,Coral Springs
+915,2017-12-22,Smuggling,Las Vegas
+916,2017-12-23,Arson,Escondido
+917,2017-12-23,Assault,Roanoke
+918,2017-12-24,Murder,Akron
+919,2017-12-24,Smuggling,Pompano Beach
+920,2017-12-25,Bribery,St. Paul
+921,2017-12-25,Bribery,Chattanooga
+922,2017-12-26,Bribery,Norfolk
+923,2017-12-27,Theft,Chicago
+924,2017-12-27,Robbery,Raleigh
+925,2017-12-29,Robbery,Tempe
+926,2017-12-29,Fraud,Antioch
+927,2017-12-29,Fraud,Spokane
+928,2017-12-29,Robbery,West Covina
+929,2017-12-31,Murder,Glendale
+930,2017-12-31,Theft,Huntington Beach
+931,2017-12-31,Fraud,Honolulu
+932,2017-12-31,Blackmail,Yonkers
+933,2017-12-31,Blackmail,Pomona
+934,2018-01-01,Blackmail,Frederick
+935,2018-01-01,Theft,Houston
+936,2018-01-02,Robbery,Las Cruces
+937,2018-01-03,Theft,Fort Lauderdale
+938,2018-01-04,Smuggling,Reno
+939,2018-01-04,Blackmail,Lakeland
+940,2018-01-04,Smuggling,Cathedral City
+941,2018-01-05,Blackmail,Canton
+942,2018-01-05,Arson,Scranton
+943,2018-01-05,Murder,Sioux City
+944,2018-01-06,Bribery,Cambridge
+945,2018-01-06,Blackmail,Orlando
+946,2018-01-06,Robbery,Wilmington
+947,2018-01-06,Bribery,Utica
+948,2018-01-06,Murder,Tempe
+949,2018-01-07,Bribery,Ann Arbor
+950,2018-01-08,Assault,Saint Petersburg
+951,2018-01-08,Murder,New Bedford
+952,2018-01-08,Bribery,Chattanooga
+953,2018-01-08,Blackmail,Evansville
+954,2018-01-08,Smuggling,St. Louis
+955,2018-01-10,Robbery,Charleston
+956,2018-01-10,Arson,Flint
+957,2018-01-10,Arson,Hialeah
+958,2018-01-10,Bribery,Barnstable
+959,2018-01-10,Blackmail,Corpus Christi
+960,2018-01-11,Assault,Harlingen
+961,2018-01-11,Blackmail,San Francisco
+962,2018-01-11,Robbery,Bonita Springs
+963,2018-01-13,Bribery,Danbury
+964,2018-01-13,Theft,Portsmouth
+965,2018-01-13,Theft,Sarasota
+966,2018-01-13,Robbery,Stamford
+967,2018-01-13,Fraud,Lincoln
+968,2018-01-14,Fraud,Beaumont
+969,2018-01-14,Bribery,Lancaster
+970,2018-01-14,Theft,Kansas City
+971,2018-01-14,Robbery,Philadelphia
+972,2018-01-14,Robbery,Reno
+973,2018-01-15,Arson,San Buenaventura
+974,2018-01-15,Bribery,Marysville
+975,2018-01-15,Fraud,Yakima
+976,2018-01-15,Fraud,Bryan
+977,2018-01-17,Theft,San Diego
+978,2018-01-17,Bribery,Reno
+979,2018-01-17,Smuggling,Knoxville
+980,2018-01-17,Fraud,Baton Rouge
+981,2018-01-18,Bribery,Boise
+982,2018-01-18,Arson,Bradenton
+983,2018-01-18,Theft,Honolulu
+984,2018-01-18,Assault,Punta Gorda
+985,2018-01-20,Fraud,Salt Lake City
+986,2018-01-20,Murder,Yonkers
+987,2018-01-21,Smuggling,Concord
+988,2018-01-21,Assault,Vancouver
+989,2018-01-22,Theft,Fontana
+990,2018-01-23,Fraud,Shreveport
+991,2018-01-23,Assault,Killeen
+992,2018-01-23,Assault,Fort Worth
+993,2018-01-24,Smuggling,Murfreesboro
+994,2018-01-24,Robbery,Vancouver
+995,2018-01-24,Fraud,Hesperia
+996,2018-01-25,Robbery,Lubbock
+997,2018-01-25,Smuggling,Palm Springs
+998,2018-01-25,Theft,Reno
+999,2018-01-25,Bribery,Elk Grove
+1000,2018-01-26,Assault,Pasadena
+1001,2018-01-26,Bribery,Columbia
+1002,2018-01-26,Smuggling,Fresno
+1003,2018-01-27,Theft,Portsmouth
+1004,2018-01-27,Bribery,Marina
+1005,2018-01-27,Arson,Denver
+1006,2018-01-27,Fraud,Bradenton
+1007,2018-01-27,Murder,Bel Air
+1008,2018-01-28,Assault,Corona
+1009,2018-01-29,Bribery,Boston
+1010,2018-01-29,Blackmail,Clarksville
+1011,2018-01-29,Robbery,Hemet
+1012,2018-01-29,Smuggling,Hartford
+1013,2018-01-30,Smuggling,Bridgeport
+1014,2018-01-31,Assault,Boise City
+1015,2018-01-31,Robbery,Coral Springs
+1016,2018-01-31,Arson,Davidson County
+1017,2018-01-31,Murder,San Buenaventura
+1018,2018-02-01,Smuggling,Seattle
+1019,2018-02-01,Bribery,Baton Rouge
+1020,2018-02-01,Murder,North Port
+1021,2018-02-02,Fraud,Johnson City
+1022,2018-02-02,Theft,Waco
+1023,2018-02-02,Robbery,Las Vegas
+1024,2018-02-02,Theft,Lewisville
+1025,2018-02-02,Blackmail,Huntington
+1026,2018-02-03,Arson,Modesto
+1027,2018-02-03,Robbery,Bryan
+1028,2018-02-03,Murder,Normal
+1029,2018-02-04,Blackmail,South Bend
+1030,2018-02-04,Assault,Normal
+1031,2018-02-06,Assault,Duluth
+1032,2018-02-06,Assault,Columbia
+1033,2018-02-08,Arson,Asheville
+1034,2018-02-09,Theft,Lubbock
+1035,2018-02-09,Fraud,Olathe
+1036,2018-02-09,Murder,Kalamazoo
+1037,2018-02-09,Murder,Boise
+1038,2018-02-09,Bribery,Miami
+1039,2018-02-10,Theft,Visalia
+1040,2018-02-10,Theft,Birmingham
+1041,2018-02-11,Theft,Hesperia
+1042,2018-02-12,Arson,Lorain
+1043,2018-02-13,Robbery,Brownsville
+1044,2018-02-13,Fraud,Lafayette
+1045,2018-02-13,Blackmail,Fresno
+1046,2018-02-13,Smuggling,Indianapolis
+1047,2018-02-14,Murder,Gilbert
+1048,2018-02-14,Murder,Scottsdale
+1049,2018-02-14,Arson,Joliet
+1050,2018-02-15,Murder,Lexington
+1051,2018-02-15,Smuggling,Fort Wayne
+1052,2018-02-15,Theft,Kailua
+1053,2018-02-15,Robbery,St. Petersburg
+1054,2018-02-16,Fraud,Reading
+1055,2018-02-16,Smuggling,Erie
+1056,2018-02-16,Bribery,Laredo
+1057,2018-02-18,Smuggling,Detroit
+1058,2018-02-18,Blackmail,Temecula
+1059,2018-02-20,Robbery,Elizabeth
+1060,2018-02-20,Arson,Fairfield
+1061,2018-02-20,Fraud,Clearwater
+1062,2018-02-21,Fraud,Hampton
+1063,2018-02-21,Theft,Gastonia
+1064,2018-02-21,Bribery,Indianapolis
+1065,2018-02-22,Blackmail,Albuquerque
+1066,2018-02-24,Assault,Westminster
+1067,2018-02-24,Smuggling,North Las Vegas
+1068,2018-02-24,Fraud,Augusta
+1069,2018-02-25,Assault,Rancho Cucamonga
+1070,2018-02-25,Blackmail,Norwalk
+1071,2018-02-25,Murder,Pompano Beach
+1072,2018-02-27,Smuggling,Kissimmee
+1073,2018-02-27,Fraud,Savannah
+1074,2018-02-27,Arson,Trenton
+1075,2018-02-27,Murder,Visalia
+1076,2018-02-28,Smuggling,Cincinnati
+1077,2018-02-28,Assault,Frederick
+1078,2018-03-02,Arson,Modesto
+1079,2018-03-02,Assault,Jefferson
+1080,2018-03-02,Murder,Bel Air
+1081,2018-03-03,Theft,Ocala
+1082,2018-03-04,Blackmail,Fort Worth
+1083,2018-03-05,Blackmail,Spartanburg
+1084,2018-03-05,Robbery,Charlotte
+1085,2018-03-05,Arson,Cary
+1086,2018-03-05,Smuggling,Utica
+1087,2018-03-07,Bribery,Hemet
+1088,2018-03-08,Robbery,Burlington
+1089,2018-03-09,Arson,Moreno Valley
+1090,2018-03-09,Bribery,Vancouver
+1091,2018-03-09,Theft,Jackson
+1092,2018-03-10,Smuggling,Knoxville
+1093,2018-03-10,Arson,Berkeley
+1094,2018-03-11,Bribery,Dallas
+1095,2018-03-11,Theft,Evansville
+1096,2018-03-11,Arson,Garden Grove
+1097,2018-03-11,Murder,Winter Haven
+1098,2018-03-12,Smuggling,Erie
+1099,2018-03-13,Blackmail,Medford
+1100,2018-03-13,Fraud,Durham
+1101,2018-03-13,Blackmail,Greensboro
+1102,2018-03-14,Murder,Baltimore
+1103,2018-03-15,Arson,Abilene
+1104,2018-03-16,Arson,Portsmouth
+1105,2018-03-16,Theft,Costa Mesa
+1106,2018-03-16,Murder,Naples
+1107,2018-03-16,Murder,Tampa
+1108,2018-03-17,Fraud,Frederick
+1109,2018-03-18,Murder,Austin
+1110,2018-03-19,Robbery,Odessa
+1111,2018-03-19,Blackmail,Reading
+1112,2018-03-19,Blackmail,Buffalo
+1113,2018-03-19,Blackmail,Manchester
+1114,2018-03-19,Murder,Fort Collins
+1115,2018-03-20,Smuggling,Portland
+1116,2018-03-20,Blackmail,Long Beach
+1117,2018-03-20,Arson,Ocala
+1118,2018-03-20,Bribery,Murfreesboro
+1119,2018-03-21,Assault,Washington
+1120,2018-03-21,Assault,Saginaw
+1121,2018-03-21,Robbery,Winter Haven
+1122,2018-03-22,Arson,Joliet
+1123,2018-03-23,Smuggling,Rancho Cucamonga
+1124,2018-03-24,Smuggling,Dayton
+1125,2018-03-24,Blackmail,Harrisburg
+1126,2018-03-24,Smuggling,Jacksonville
+1127,2018-03-25,Murder,Lake Charles
+1128,2018-03-25,Blackmail,Carrollton
+1129,2018-03-25,Theft,Toledo
+1130,2018-03-25,Fraud,Coral Springs
+1131,2018-03-27,Robbery,Providence
+1132,2018-03-28,Assault,Lansing
+1133,2018-03-29,Smuggling,Lancaster
+1134,2018-03-29,Murder,Duluth
+1135,2018-03-29,Theft,Syracuse
+1136,2018-03-29,Murder,Odessa
+1137,2018-03-29,Smuggling,Bryan
+1138,2018-03-30,Murder,Oceanside
+1139,2018-03-30,Theft,Detroit
+1140,2018-03-30,Theft,York
+1141,2018-03-30,Robbery,Lakewood
+1142,2018-03-31,Arson,Coral Springs
+1143,2018-03-31,Robbery,Wilmington
+1144,2018-03-31,Blackmail,Garland
+1145,2018-03-31,Bribery,Port Arthur
+1146,2018-03-31,Smuggling,Bradenton
+1147,2018-04-01,Bribery,Springfield
+1148,2018-04-01,Fraud,Grayslake
+1149,2018-04-01,Arson,Bakersfield
+1150,2018-04-01,Fraud,Melbourne
+1151,2018-04-02,Theft,Gastonia
+1152,2018-04-02,Assault,Ogden
+1153,2018-04-02,Assault,Portsmouth
+1154,2018-04-02,Robbery,Naperville
+1155,2018-04-02,Arson,Naples
+1156,2018-04-03,Robbery,Roseville
+1157,2018-04-04,Robbery,Orange
+1158,2018-04-04,Theft,Murfreesboro
+1159,2018-04-04,Assault,Santa Maria
+1160,2018-04-04,Arson,South Bend
+1161,2018-04-06,Robbery,Clearwater
+1162,2018-04-07,Robbery,Newport News
+1163,2018-04-07,Fraud,Hollywood
+1164,2018-04-07,Blackmail,Fargo
+1165,2018-04-07,Bribery,Eugene
+1166,2018-04-08,Smuggling,Daytona Beach
+1167,2018-04-08,Bribery,Newark
+1168,2018-04-08,Arson,Akron
+1169,2018-04-10,Murder,Lorain
+1170,2018-04-10,Robbery,Bloomington
+1171,2018-04-10,Blackmail,Round Lake Beach
+1172,2018-04-10,Arson,Santa Ana
+1173,2018-04-11,Robbery,Huntington
+1174,2018-04-12,Theft,Monterey
+1175,2018-04-13,Murder,New Orleans
+1176,2018-04-14,Arson,San Jose
+1177,2018-04-14,Blackmail,Clarke County
+1178,2018-04-14,Murder,Davidson County
+1179,2018-04-14,Fraud,Myrtle Beach
+1180,2018-04-14,Blackmail,Mesquite
+1181,2018-04-15,Murder,Kansas City
+1182,2018-04-17,Murder,Winter Haven
+1183,2018-04-17,Smuggling,Columbia
+1184,2018-04-17,Arson,Clarke County
+1185,2018-04-17,Bribery,San Diego
+1186,2018-04-18,Assault,Corona
+1187,2018-04-18,Assault,Hialeah
+1188,2018-04-18,Assault,Port St. Lucie
+1189,2018-04-19,Arson,Fort Collins
+1190,2018-04-19,Assault,Pittsburgh
+1191,2018-04-19,Bribery,Poughkeepsie
+1192,2018-04-20,Theft,San Jose
+1193,2018-04-20,Blackmail,Lansing
+1194,2018-04-20,Assault,Panama City
+1195,2018-04-20,Robbery,Fitchburg
+1196,2018-04-21,Fraud,Odessa
+1197,2018-04-21,Blackmail,Hemet
+1198,2018-04-21,Assault,Tuscaloosa
+1199,2018-04-22,Assault,Port Arthur
+1200,2018-04-22,Blackmail,Madison
+1201,2018-04-22,Arson,Naperville
+1202,2018-04-24,Arson,New York
+1203,2018-04-25,Arson,Louisville
+1204,2018-04-25,Robbery,San Francisco
+1205,2018-04-25,Blackmail,Chula Vista
+1206,2018-04-25,Robbery,Hesperia
+1207,2018-04-25,Bribery,Thousand Oaks
+1208,2018-04-26,Smuggling,Trenton
+1209,2018-04-26,Assault,New Bedford
+1210,2018-04-26,Theft,Danbury
+1211,2018-04-27,Fraud,West Valley City
+1212,2018-04-27,Theft,Mobile
+1213,2018-04-27,Blackmail,Laredo
+1214,2018-04-27,Arson,Leominster
+1215,2018-04-27,Murder,St. Petersburg
+1216,2018-04-28,Murder,Appleton
+1217,2018-04-28,Fraud,Memphis
+1218,2018-04-28,Assault,Hickory
+1219,2018-04-28,Arson,Denton
+1220,2018-04-28,Blackmail,Lorain
+1221,2018-04-29,Murder,Toledo
+1222,2018-04-30,Murder,Spokane
+1223,2018-04-30,Robbery,Trenton
+1224,2018-04-30,Bribery,Garden Grove
+1225,2018-04-30,Fraud,Houma
+1226,2018-04-30,Assault,Fontana
+1227,2018-05-01,Assault,Trenton
+1228,2018-01-15,Murder,SQL City

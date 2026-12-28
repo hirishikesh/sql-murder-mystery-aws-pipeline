@@ -1,0 +1,40 @@
+table fact_gym_checkins
+	lineageTag: 3f89411e-bc98-51df-a4a2-351c0c417111
+
+	measure 'Gym Check-ins' = COUNTROWS ( fact_gym_checkins )
+		formatString: #,0
+		displayFolder: People
+		lineageTag: 3df6b5d5-4aa5-5f8b-8dba-98ac692a3902
+
+	column person_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: efb89c36-3ed8-55cc-83fe-77a29cd2c7d5
+		summarizeBy: none
+		sourceColumn: person_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 50ecf9ab-8c2d-54fa-848d-44c8f6960974
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_gym_checkins = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com", [RelativePath = RepoPath & "fact_gym_checkins.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"person_id", Int64.Type}, {"date", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

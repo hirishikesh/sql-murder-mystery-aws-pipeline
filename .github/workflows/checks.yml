@@ -1,0 +1,20 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r pipeline/requirements.txt "jsonschema>=4.18"
+      - name: Pipeline tests
+        working-directory: pipeline
+        run: python -m unittest
+      - name: Power BI project matches its generator
+        run: python powerbi/build_pbip.py && git diff --exit-code
+      - name: Power BI schemas and field references
+        run: python powerbi/validate_pbip.py

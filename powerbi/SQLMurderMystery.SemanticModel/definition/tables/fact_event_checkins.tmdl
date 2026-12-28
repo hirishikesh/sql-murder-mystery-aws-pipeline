@@ -1,0 +1,48 @@
+table fact_event_checkins
+	lineageTag: a8140c0f-7388-5026-8e92-27795642a1f1
+
+	measure 'Event Check-ins' = COUNTROWS ( fact_event_checkins )
+		formatString: #,0
+		displayFolder: People
+		lineageTag: dcd23eb8-6439-5310-b410-c2928220a141
+
+	column person_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: b73e4785-3843-57cc-94d1-4371e39ac4e8
+		summarizeBy: none
+		sourceColumn: person_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: dd50c097-8a1b-5b34-9012-646d6f021fca
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column event_name
+		dataType: string
+		lineageTag: cdeac199-692b-5eaa-8862-0e44979fb521
+		summarizeBy: none
+		sourceColumn: event_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_event_checkins = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com", [RelativePath = RepoPath & "fact_event_checkins.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"person_id", Int64.Type}, {"date", type date}, {"event_name", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

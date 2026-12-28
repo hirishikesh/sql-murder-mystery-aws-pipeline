@@ -1,0 +1,5 @@
+/// owner/repository/branch/folder on GitHub that holds the dashboard CSVs (ends with a slash)
+expression RepoPath = "hirishikesh/sql-murder-mystery-aws-pipeline/main/data/powerbi/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 4ffb1ae5-c003-5483-af34-6fded84d023a
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,21 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RepoPath", "dim_date", "dim_person", "fact_crimes", "fact_event_checkins", "fact_gym_checkins", "clue_steps", "source_tables", "fact_benchmark"]
+
+ref table dim_date
+ref table dim_person
+ref table fact_crimes
+ref table fact_event_checkins
+ref table fact_gym_checkins
+ref table clue_steps
+ref table source_tables
+ref table fact_benchmark

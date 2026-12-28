@@ -1,0 +1,167 @@
+table fact_benchmark
+	lineageTag: bbd582fe-3d77-525a-90a7-491b2c6530fa
+
+	measure 'Benchmark Runs' = COUNTROWS ( fact_benchmark )
+		formatString: 0
+		displayFolder: Benchmark
+		lineageTag: fa34d120-2b62-5397-ab63-d721a27f13d3
+
+	measure 'Correct Runs %' = DIVIDE ( SUM ( fact_benchmark[is_correct] ), [Benchmark Runs] )
+		formatString: 0%
+		displayFolder: Benchmark
+		lineageTag: d8a53422-7df2-5f11-86d9-ab4d7b20807d
+
+	measure 'Median End-to-end (s)' = MEDIAN ( fact_benchmark[end_to_end_s] )
+		formatString: 0.0
+		displayFolder: Benchmark
+		lineageTag: 796baea7-8413-57fb-9e17-93bf405474ac
+
+	measure 'Median Athena (s)' = MEDIAN ( fact_benchmark[athena_s] )
+		formatString: 0.00
+		displayFolder: Benchmark
+		lineageTag: f1240995-55a4-5d45-aae1-43758bfe94bd
+
+	measure 'Median Scanned (MB)' = MEDIAN ( fact_benchmark[scanned_mb] )
+		formatString: 0.00
+		displayFolder: Benchmark
+		lineageTag: 3b154da6-93fe-539a-9fa9-fab49c58034a
+
+	measure 'Median Rows per Second' = MEDIAN ( fact_benchmark[rows_per_s] )
+		formatString: #,0
+		displayFolder: Benchmark
+		lineageTag: 49f28446-2f93-5f9a-a239-8e07447650f0
+
+	measure 'Gzip Scan Reduction %' =
+			VAR plain = CALCULATE ( [Median Scanned (MB)], fact_benchmark[encoding] = "Plain" )
+			VAR gzip = CALCULATE ( [Median Scanned (MB)], fact_benchmark[encoding] = "Gzip" )
+			RETURN DIVIDE ( plain - gzip, plain )
+		formatString: 0.0%
+		displayFolder: Benchmark
+		lineageTag: 57c5479e-bac3-5507-b3ff-926abf881929
+
+	measure 'Original Data Scan Reduction %' =
+			CALCULATE ( [Gzip Scan Reduction %], ALL ( fact_benchmark ),
+			    fact_benchmark[workload] = "Original (56.6K)" )
+		formatString: 0.0%
+		displayFolder: Benchmark
+		lineageTag: 0a1d7ca1-2b13-580e-ae6d-28a48880a944
+
+	column run
+		dataType: string
+		lineageTag: 4c78778b-d35a-587a-aeec-ba6bff0e795b
+		summarizeBy: none
+		sourceColumn: run
+
+		annotation SummarizationSetBy = Automatic
+
+	column workload
+		dataType: string
+		lineageTag: 846b204d-e3a1-54e4-b981-b308efe60476
+		summarizeBy: none
+		sourceColumn: workload
+		sortByColumn: workload_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column workload_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 1f598b7c-92d4-5c90-89af-082798e1c618
+		summarizeBy: none
+		sourceColumn: workload_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column encoding
+		dataType: string
+		lineageTag: 74217ab0-2385-5a70-8696-975538f77f11
+		summarizeBy: none
+		sourceColumn: encoding
+
+		annotation SummarizationSetBy = Automatic
+
+	column repeat
+		dataType: int64
+		formatString: 0
+		lineageTag: 915f6f57-d63e-5a36-aef0-39e6b23a9ba1
+		summarizeBy: none
+		sourceColumn: repeat
+
+		annotation SummarizationSetBy = Automatic
+
+	column input_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 5913c01f-9426-59cf-a92e-c6484100b57e
+		summarizeBy: none
+		sourceColumn: input_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_correct
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 7239cbc6-e783-507b-8373-28bcc2fd1695
+		summarizeBy: none
+		sourceColumn: is_correct
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_to_end_s
+		dataType: double
+		formatString: 0.##
+		lineageTag: 57e0c4a4-e99b-53dd-b74a-832e0782c63a
+		summarizeBy: none
+		sourceColumn: end_to_end_s
+
+		annotation SummarizationSetBy = Automatic
+
+	column transform_s
+		dataType: double
+		formatString: 0.##
+		lineageTag: 660cc2c1-2083-52e8-8215-d8951e7b7c04
+		summarizeBy: none
+		sourceColumn: transform_s
+
+		annotation SummarizationSetBy = Automatic
+
+	column athena_s
+		dataType: double
+		formatString: 0.##
+		lineageTag: b12dec73-2d29-5a0b-82aa-6d90ec24d582
+		summarizeBy: none
+		sourceColumn: athena_s
+
+		annotation SummarizationSetBy = Automatic
+
+	column scanned_mb
+		dataType: double
+		formatString: 0.##
+		lineageTag: cf435abb-2677-55ea-a0aa-355fbec10a21
+		summarizeBy: none
+		sourceColumn: scanned_mb
+
+		annotation SummarizationSetBy = Automatic
+
+	column rows_per_s
+		dataType: int64
+		formatString: 0
+		lineageTag: b290c15d-ca11-582c-bfaa-6767cd2d18f7
+		summarizeBy: none
+		sourceColumn: rows_per_s
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_benchmark = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com", [RelativePath = RepoPath & "fact_benchmark.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"run", type text}, {"workload", type text}, {"workload_order", Int64.Type}, {"encoding", type text}, {"repeat", Int64.Type}, {"input_rows", Int64.Type}, {"is_correct", Int64.Type}, {"end_to_end_s", type number}, {"transform_s", type number}, {"athena_s", type number}, {"scanned_mb", type number}, {"rows_per_s", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

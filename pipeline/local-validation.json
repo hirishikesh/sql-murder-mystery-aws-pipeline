@@ -1,0 +1,250 @@
+[
+  {
+    "engine": "SQLite local validation",
+    "workload": "original",
+    "variant": "plain",
+    "rows": 56649,
+    "table_rows": {
+      "crime_scene_report": 1228,
+      "drivers_license": 10007,
+      "facebook_event_checkin": 20011,
+      "interview": 4991,
+      "get_fit_now_member": 184,
+      "get_fit_now_check_in": 2703,
+      "income": 7514,
+      "person": 10011
+    },
+    "serialized_bytes": 2868889,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "0e0548f3030765998230c4e7001e82ab338f8ba91bc6c0a512e5ea4256ca0e8a",
+      "drivers_license": "bf95d68ab3312ac057a53b1e4aca63e1a6971118a35f658cb637a3e3a6600efc",
+      "facebook_event_checkin": "80330e36b5a8451f50cedcc96cfb5f289c0e5b56e9b0df239d3ca126d62da279",
+      "interview": "adfc4e527e9ef08c33e714c58cd8397d8e2810846e499223f39f90b31eaefee1",
+      "get_fit_now_member": "d6859f406dd938ed4e7cb02208502c7285692a85a905b6b153916942cc210619",
+      "get_fit_now_check_in": "c9a75f4d8946a152d41edaec29ec4ae0db50fb46a2360e3e98be1ea394d2caad",
+      "income": "31e3df6edc44446509553c7441d636dd47d2954b9b9460943b2fee726b4c3694",
+      "person": "c8f8e134902c258cb01a0dea8053e841b54cfececa6e2a939b86fdde3bfa2e2a"
+    }
+  },
+  {
+    "engine": "SQLite local validation",
+    "workload": "original",
+    "variant": "gzip",
+    "rows": 56649,
+    "table_rows": {
+      "crime_scene_report": 1228,
+      "drivers_license": 10007,
+      "facebook_event_checkin": 20011,
+      "interview": 4991,
+      "get_fit_now_member": 184,
+      "get_fit_now_check_in": 2703,
+      "income": 7514,
+      "person": 10011
+    },
+    "serialized_bytes": 1269262,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "0e0548f3030765998230c4e7001e82ab338f8ba91bc6c0a512e5ea4256ca0e8a",
+      "drivers_license": "bf95d68ab3312ac057a53b1e4aca63e1a6971118a35f658cb637a3e3a6600efc",
+      "facebook_event_checkin": "80330e36b5a8451f50cedcc96cfb5f289c0e5b56e9b0df239d3ca126d62da279",
+      "interview": "adfc4e527e9ef08c33e714c58cd8397d8e2810846e499223f39f90b31eaefee1",
+      "get_fit_now_member": "d6859f406dd938ed4e7cb02208502c7285692a85a905b6b153916942cc210619",
+      "get_fit_now_check_in": "c9a75f4d8946a152d41edaec29ec4ae0db50fb46a2360e3e98be1ea394d2caad",
+      "income": "31e3df6edc44446509553c7441d636dd47d2954b9b9460943b2fee726b4c3694",
+      "person": "c8f8e134902c258cb01a0dea8053e841b54cfececa6e2a939b86fdde3bfa2e2a"
+    }
+  },
+  {
+    "engine": "SQLite local validation",
+    "workload": "10k",
+    "variant": "plain",
+    "rows": 10000,
+    "table_rows": {
+      "crime_scene_report": 1,
+      "drivers_license": 1666,
+      "facebook_event_checkin": 1669,
+      "interview": 4,
+      "get_fit_now_member": 1664,
+      "get_fit_now_check_in": 1664,
+      "income": 1666,
+      "person": 1666
+    },
+    "serialized_bytes": 398995,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "263265ed16e639038ebcf7624a032e9b389a9538e34b0cedbcc92d3e8a867b7d",
+      "drivers_license": "c0212831957d91011f0aea0b48a56c740dd850749160a6b0b8deb25bce2f3aa3",
+      "facebook_event_checkin": "018b8ff13b8ac3a261f5a1a6e6d0010eb12ef75cbda67817b4701a5a6f28af4a",
+      "interview": "06ef10ffd69cc30e593902e74db8ab12e78c99efc329b512b2802de0278924dd",
+      "get_fit_now_member": "987f1c12bce986ead04a7686c1ea1bcc9a516ee2b721be0d7f89d7f0d16bac5a",
+      "get_fit_now_check_in": "1738e9e8436d462426991e25be035b3d9e944942e94c11bde678db99fd59ee18",
+      "income": "568a1e484a9d743b5ffc631ee95edb779daeaccb75ae2e4b831ef969722052e2",
+      "person": "7956237f320fe7f403a80c5d335c2d4d19a3c4c7558c0345934c510af3ddcee2"
+    }
+  },
+  {
+    "engine": "SQLite local validation",
+    "workload": "10k",
+    "variant": "gzip",
+    "rows": 10000,
+    "table_rows": {
+      "crime_scene_report": 1,
+      "drivers_license": 1666,
+      "facebook_event_checkin": 1669,
+      "interview": 4,
+      "get_fit_now_member": 1664,
+      "get_fit_now_check_in": 1664,
+      "income": 1666,
+      "person": 1666
+    },
+    "serialized_bytes": 47255,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "263265ed16e639038ebcf7624a032e9b389a9538e34b0cedbcc92d3e8a867b7d",
+      "drivers_license": "c0212831957d91011f0aea0b48a56c740dd850749160a6b0b8deb25bce2f3aa3",
+      "facebook_event_checkin": "018b8ff13b8ac3a261f5a1a6e6d0010eb12ef75cbda67817b4701a5a6f28af4a",
+      "interview": "06ef10ffd69cc30e593902e74db8ab12e78c99efc329b512b2802de0278924dd",
+      "get_fit_now_member": "987f1c12bce986ead04a7686c1ea1bcc9a516ee2b721be0d7f89d7f0d16bac5a",
+      "get_fit_now_check_in": "1738e9e8436d462426991e25be035b3d9e944942e94c11bde678db99fd59ee18",
+      "income": "568a1e484a9d743b5ffc631ee95edb779daeaccb75ae2e4b831ef969722052e2",
+      "person": "7956237f320fe7f403a80c5d335c2d4d19a3c4c7558c0345934c510af3ddcee2"
+    }
+  },
+  {
+    "engine": "SQLite local validation",
+    "workload": "100k",
+    "variant": "plain",
+    "rows": 100000,
+    "table_rows": {
+      "crime_scene_report": 1,
+      "drivers_license": 16666,
+      "facebook_event_checkin": 16669,
+      "interview": 4,
+      "get_fit_now_member": 16664,
+      "get_fit_now_check_in": 16664,
+      "income": 16666,
+      "person": 16666
+    },
+    "serialized_bytes": 3983995,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "263265ed16e639038ebcf7624a032e9b389a9538e34b0cedbcc92d3e8a867b7d",
+      "drivers_license": "9bd82ca120c4252442f8218d61dd6f82348be3814b0dbae515764f4f4f1ae820",
+      "facebook_event_checkin": "ecc364cdedb775ea4b34dad02dbb38e27babf8ddbd90f46f579f8f460b1ec54d",
+      "interview": "06ef10ffd69cc30e593902e74db8ab12e78c99efc329b512b2802de0278924dd",
+      "get_fit_now_member": "584690400a6e8c84abeaa390ebdbaaf54730cda7756ca7127f9e948e833e152a",
+      "get_fit_now_check_in": "90dc164cb9afb5473901022e7ae8ef224db846c62fd78bde95c62f1a2e4c51dd",
+      "income": "dd9b177664621006afba6c556bb99519e76e49a741b6288c72fd3deee6722b11",
+      "person": "cc0e88d457de16877f3755ca2081d4dae77b82a9e89edff8daa623f9e4bea2bb"
+    }
+  },
+  {
+    "engine": "SQLite local validation",
+    "workload": "100k",
+    "variant": "gzip",
+    "rows": 100000,
+    "table_rows": {
+      "crime_scene_report": 1,
+      "drivers_license": 16666,
+      "facebook_event_checkin": 16669,
+      "interview": 4,
+      "get_fit_now_member": 16664,
+      "get_fit_now_check_in": 16664,
+      "income": 16666,
+      "person": 16666
+    },
+    "serialized_bytes": 461252,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "263265ed16e639038ebcf7624a032e9b389a9538e34b0cedbcc92d3e8a867b7d",
+      "drivers_license": "9bd82ca120c4252442f8218d61dd6f82348be3814b0dbae515764f4f4f1ae820",
+      "facebook_event_checkin": "ecc364cdedb775ea4b34dad02dbb38e27babf8ddbd90f46f579f8f460b1ec54d",
+      "interview": "06ef10ffd69cc30e593902e74db8ab12e78c99efc329b512b2802de0278924dd",
+      "get_fit_now_member": "584690400a6e8c84abeaa390ebdbaaf54730cda7756ca7127f9e948e833e152a",
+      "get_fit_now_check_in": "90dc164cb9afb5473901022e7ae8ef224db846c62fd78bde95c62f1a2e4c51dd",
+      "income": "dd9b177664621006afba6c556bb99519e76e49a741b6288c72fd3deee6722b11",
+      "person": "cc0e88d457de16877f3755ca2081d4dae77b82a9e89edff8daa623f9e4bea2bb"
+    }
+  },
+  {
+    "engine": "SQLite local validation",
+    "workload": "1m",
+    "variant": "plain",
+    "rows": 1000000,
+    "table_rows": {
+      "crime_scene_report": 1,
+      "drivers_license": 166666,
+      "facebook_event_checkin": 166669,
+      "interview": 4,
+      "get_fit_now_member": 166664,
+      "get_fit_now_check_in": 166664,
+      "income": 166666,
+      "person": 166666
+    },
+    "serialized_bytes": 39833995,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "263265ed16e639038ebcf7624a032e9b389a9538e34b0cedbcc92d3e8a867b7d",
+      "drivers_license": "9982cc13b60a97904fc5073d1fd7f20245cdc9ce6ceb8678cade5ebadef757f8",
+      "facebook_event_checkin": "1e78d793f06355892294a155b561e8d1898143734e56af274b920f35e4b5fb82",
+      "interview": "06ef10ffd69cc30e593902e74db8ab12e78c99efc329b512b2802de0278924dd",
+      "get_fit_now_member": "6f216b9dc105bbf56e3d2107eebd849d4e3ee649bb16bd6a399365ff782caba2",
+      "get_fit_now_check_in": "cae92ab57d1fb9be85901c07905d45fe5f1658941fd53c9d232da451e710b1cb",
+      "income": "130fff2dd178e3a9ef27ca676d179b58dcb87afa6ead7ec0e8c6dda1de2a2b2b",
+      "person": "4206225a732a30c99211f203b3150ace0bbe2d08a7e8614c14d439a4c0a5abec"
+    }
+  },
+  {
+    "engine": "SQLite local validation",
+    "workload": "1m",
+    "variant": "gzip",
+    "rows": 1000000,
+    "table_rows": {
+      "crime_scene_report": 1,
+      "drivers_license": 166666,
+      "facebook_event_checkin": 166669,
+      "interview": 4,
+      "get_fit_now_member": 166664,
+      "get_fit_now_check_in": 166664,
+      "income": 166666,
+      "person": 166666
+    },
+    "serialized_bytes": 4595613,
+    "solution": [
+      "Jeremy Bowers",
+      "Miranda Priestly"
+    ],
+    "hashes": {
+      "crime_scene_report": "263265ed16e639038ebcf7624a032e9b389a9538e34b0cedbcc92d3e8a867b7d",
+      "drivers_license": "9982cc13b60a97904fc5073d1fd7f20245cdc9ce6ceb8678cade5ebadef757f8",
+      "facebook_event_checkin": "1e78d793f06355892294a155b561e8d1898143734e56af274b920f35e4b5fb82",
+      "interview": "06ef10ffd69cc30e593902e74db8ab12e78c99efc329b512b2802de0278924dd",
+      "get_fit_now_member": "6f216b9dc105bbf56e3d2107eebd849d4e3ee649bb16bd6a399365ff782caba2",
+      "get_fit_now_check_in": "cae92ab57d1fb9be85901c07905d45fe5f1658941fd53c9d232da451e710b1cb",
+      "income": "130fff2dd178e3a9ef27ca676d179b58dcb87afa6ead7ec0e8c6dda1de2a2b2b",
+      "person": "4206225a732a30c99211f203b3150ace0bbe2d08a7e8614c14d439a4c0a5abec"
+    }
+  }
+]

@@ -1,0 +1,56 @@
+table fact_crimes
+	lineageTag: 667b39bd-d3be-55c5-9777-a50aaaa2e834
+
+	measure 'Crimes' = COUNTROWS ( fact_crimes )
+		formatString: #,0
+		displayFolder: Case
+		lineageTag: 8b3bec2f-0185-546a-a11e-8fa170c23423
+
+	column crime_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: ef809d16-5b76-5a6a-b785-b379f184e921
+		summarizeBy: none
+		sourceColumn: crime_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 64248055-950a-5077-8195-4e71a45f6e0e
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column crime_type
+		dataType: string
+		lineageTag: ddd197e5-6761-58f2-b53a-ac64fcb690a8
+		summarizeBy: none
+		sourceColumn: crime_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 9bdea122-7627-5b0b-9ec6-30c21a2146ae
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_crimes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com", [RelativePath = RepoPath & "fact_crimes.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"crime_id", Int64.Type}, {"date", type date}, {"crime_type", type text}, {"city", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

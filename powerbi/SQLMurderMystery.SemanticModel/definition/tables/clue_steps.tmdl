@@ -1,0 +1,60 @@
+table clue_steps
+	lineageTag: 7000500d-9f49-5a92-9107-9713ef3e4755
+
+	measure 'Killer Suspects' = CALCULATE ( SUM ( clue_steps[remaining] ), clue_steps[case] = "Killer" )
+		formatString: #,0
+		displayFolder: Case
+		lineageTag: 9c52f843-4404-5c21-8260-98f8275709fb
+
+	measure 'Organiser Suspects' = CALCULATE ( SUM ( clue_steps[remaining] ), clue_steps[case] = "Organiser" )
+		formatString: #,0
+		displayFolder: Case
+		lineageTag: 265d1ba3-279b-52bd-b846-c34894cb0a5f
+
+	column case
+		dataType: string
+		lineageTag: 56a28e68-53c2-542a-808b-45aac9de1c6e
+		summarizeBy: none
+		sourceColumn: case
+
+		annotation SummarizationSetBy = Automatic
+
+	column step_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 1139c454-d082-5046-868c-7a79f2ebb94e
+		summarizeBy: none
+		sourceColumn: step_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column step
+		dataType: string
+		lineageTag: a52b9237-f9d0-5b5f-a026-b8f2d278acff
+		summarizeBy: none
+		sourceColumn: step
+
+		annotation SummarizationSetBy = Automatic
+
+	column remaining
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: e36d27d9-f00e-5ed8-a34c-af92a77510a3
+		summarizeBy: none
+		sourceColumn: remaining
+
+		annotation SummarizationSetBy = Automatic
+
+	partition clue_steps = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com", [RelativePath = RepoPath & "clue_steps.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"case", type text}, {"step_order", Int64.Type}, {"step", type text}, {"remaining", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
